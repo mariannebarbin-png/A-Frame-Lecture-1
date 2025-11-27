@@ -7,79 +7,41 @@
   <body>
     <a-scene>
 
-      <!-- STEP 1: ASSET MANAGEMENT (EXACT FILENAMES FROM YOUR FOLDER) -->
-      <a-assets>
-        <img id="L09-img-01" src="07/assets/L09-img-1024x768-flat.jpg">
-        <img id="L09-img-02" src="07/assets/L09-img-1024x768-curved-L.jpg">
-        <img id="L09-img-03" src="07/assets/L09-img-1024x768-curved-R.jpg">
-        <img id="L09-img-04" src="07/assets/L09-img-1024x768-curved-layout-C.jpg">
-        <img id="L09-img-05" src="07/assets/L09-img-1024x768-curved-layout-L.jpg">
-        <img id="L09-img-06" src="07/assets/L09-img-1024x768-curved-layout-R.jpg">
-      </a-assets>
+        <a-assets>
+            <img id="L09-img-03" src="07/assets/L09-img-1024x768-curved-layout-C.jpg">
+            <img id="L09-img-04" src="07/assets/L09-img-1024x768-curved-layout-L.jpg">
+            <img id="L09-img-05" src="07/assets/L09-img-1024x768-curved-layout-R.jpg">
+        </a-assets>
+        
+        <a-curvedimage
+            src="#L09-img-03"
+            theta-length="50"
+            theta-start="90"
+            radius="0.5"
+            height="0.327"
+            position="0 1.5 0"
+            scale="3 3 3">
+        </a-curvedimage>
 
-      <!-- STEP 2: FLAT IMAGE -->
-      <a-image
-        src="#L09-img-01"
-        position="0 1.5 -3"
-        width="1"
-        height="0.75"
-        scale="3 3 1">
-      </a-image>
+        <a-curvedimage
+            src="#L09-img-04"
+            theta-length="50"
+            theta-start="155"
+            radius="0.5"
+            height="0.327"
+            position="0 1.5 0"
+            scale="3 3 3">
+        </a-curvedimage>
 
-      <!-- STEP 3: SINGLE CURVED IMAGE -->
-      <a-curvedimage
-        src="#L09-img-02"
-        theta-length="90"
-        theta-start="135"
-        radius="0.707"
-        height="0.833"
-        position="0 1.5 0"
-        scale="3 3 3">
-      </a-curvedimage>
-
-      <!-- STEP 4: WIDTH REFERENCE BOX -->
-      <a-box color="#AA0000"
-             opacity="0.5"
-             width="3"
-             height="0.1"
-             depth="3"
-             position="0 1.5 -1.5">
-      </a-box>
-
-      <!-- STEP 5: 3-PANEL CURVED LAYOUT -->
-
-      <!-- RIGHT -->
-      <a-curvedimage
-        src="#L09-img-06"
-        theta-length="50"
-        theta-start="50"
-        radius="0.5"
-        height="0.327"
-        position="2 1.5 0"
-        scale="3 3 3">
-      </a-curvedimage>
-
-      <!-- CENTER -->
-      <a-curvedimage
-        src="#L09-img-04"
-        theta-length="50"
-        theta-start="155"
-        radius="0.5"
-        height="0.327"
-        position="0 1.5 0"
-        scale="3 3 3">
-      </a-curvedimage>
-
-      <!-- LEFT -->
-      <a-curvedimage
-        src="#L09-img-05"
-        theta-length="50"
-        theta-start="220"
-        radius="0.5"
-        height="0.327"
-        position="-2 1.5 0"
-        scale="3 3 3">
-      </a-curvedimage>
+        <a-curvedimage
+            src="#L09-img-05"
+            theta-length="50"
+            theta-start="220"
+            radius="0.5"
+            height="0.327"
+            position="0 1.5 0"
+            scale="3 3 3">
+        </a-curvedimage>
 
     </a-scene>
   </body>
